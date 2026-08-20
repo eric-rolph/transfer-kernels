@@ -1,0 +1,32 @@
+name: Framework change
+description: Propose a bounded change to KERNEL, record semantics, scoring, or governance.
+title: "[Framework]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Give an example where the current framework produces ambiguity, unnecessary work, or a bad decision.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Identify the exact rule, template, validator behavior, or documentation affected.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Tradeoffs and migration
+      description: What becomes easier, harder, incompatible, or newly required?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance checks
+      description: How can maintainers verify that the change solves the stated problem?
+    validations:
+      required: true

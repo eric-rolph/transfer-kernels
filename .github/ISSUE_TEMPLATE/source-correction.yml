@@ -1,0 +1,32 @@
+name: Source correction
+description: Correct an unsupported, outdated, or misclassified claim.
+title: "[Source correction]: "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record or claim ID
+      placeholder: S-0001 / C-003
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current claim
+      description: Link the file and quote only the minimum text needed to identify the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Correcting evidence
+      description: Provide a canonical source and exact section, page, figure, table, timestamp, or version.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction
+      description: Include the appropriate claim class and any downstream records affected.
+    validations:
+      required: true

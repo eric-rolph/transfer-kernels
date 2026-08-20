@@ -1,0 +1,49 @@
+name: Experiment report
+description: Report evidence that supports, rejects, or narrows a concept or kernel.
+title: "[Experiment]: "
+body:
+  - type: input
+    id: records
+    attributes:
+      label: Related record IDs
+      placeholder: E-0001, I-0001, K-0001
+    validations:
+      required: true
+  - type: textarea
+    id: preregistered
+    attributes:
+      label: Pre-specified hypothesis and threshold
+      description: Link the experiment record or state what was fixed before observing results.
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Methods, data, and artifacts
+      description: Link reproducible materials and describe access restrictions.
+    validations:
+      required: true
+  - type: dropdown
+    id: decision
+    attributes:
+      label: Decision
+      options:
+        - Supported
+        - Rejected
+        - Inconclusive
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results and uncertainty
+      description: Report primary, guardrail, subgroup, and adverse results—including failures.
+    validations:
+      required: true
+  - type: textarea
+    id: updates
+    attributes:
+      label: Proposed record updates
+      description: Which assumptions, boundaries, scores, or statuses should change?
+    validations:
+      required: true

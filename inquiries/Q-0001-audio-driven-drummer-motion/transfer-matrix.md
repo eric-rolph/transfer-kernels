@@ -1,0 +1,24 @@
+# Transfer matrix
+
+Every row below is a `[transfer-hypothesis]`, not a reported result. “Disposition” records the next reasoning action, not a claim of technical feasibility or novelty.
+
+| Candidate | Kernel | Lens | Source role | Target role | Structural equivalence | Important mismatch | Observable metric | Disposition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Racket-impact motion synthesis | K-0001 | mechanism | Natural body motion + precise stick tip | Plausible swing + precise racket sweet spot | Articulated motion terminates in a sparse contact-critical endpoint | Ball and racket both move; impact changes subsequent dynamics | Contact miss distance plus pose-quality guardrail | **Shortlist**; build concept and experiment |
+| Piano performance animation | K-0001 | application | Body rotations + stick-tip positions | Torso/arm posture + fingertip/key contacts | Global expression coexists with millimeter-scale timed contacts | Many simultaneous fingers and key-force dynamics | Wrong-key distance, onset error, pose realism | Explore after target literature review |
+| Sign-language contact synthesis | K-0001 | application | Global plausibility + sparse contact precision | Natural signing + finger/palm/facial contacts | A small set of contacts may dominate semantic validity | Meaning depends on trajectories and handshape, not contact alone | Contact deviation plus sign-recognition accuracy | Explore with Deaf-led domain review |
+| Robotic tool-use imitation | K-0001 | mechanism | Skeletal integrity + endpoint accuracy | Stable joint motion + tool-tip contact | Joint-space convenience can hide task-space error | Dynamics, force, and safety constraints are stronger | Task-space error, force limit violations, success rate | Explore with physics-aware baseline |
+| Guitar audio → hand motion → tablature | K-0002 | inverse use | Audio → drummer motion → MIDI | Audio → fingerboard motion → tablature | Physical pose constrains ambiguous symbolic interpretations | Multiple fingerings can produce the same pitch; occluded detail | Note/fret F1 and fingering plausibility | Candidate; verify data access |
+| Foley event parameterization | K-0002 | inverse use | Noisy impact audio → motion → event | Sound → interaction trajectory → event metadata | Physical trajectory may disambiguate similar impact sounds | Many objects share acoustics and motion may be non-identifiable | Event F1 and parameter error versus direct model | Candidate; narrow event family |
+| Acoustic fault augmentation | K-0003 | data strategy | Same motion with varied kits/effects | Same machine state with varied microphones/rooms/noise | Nuisance acoustics vary while fault label persists | Synthetic fault acoustics may omit causal degradation | Real-holdout AUROC and calibration | Candidate; require label-preservation audit |
+| Simulated contact-sound robotics | K-0003 | data strategy | Render acoustic variants for fixed motion | Render sensor/audio variants for fixed robot trajectory | Expensive physical ground truth can be reused across nuisance renderings | Sim-to-real gap includes contact physics, not only sensors | Real-world task success under held-out conditions | Candidate; separate physics and sensor shifts |
+| Tap-footwork alignment benchmark | K-0004 | evaluation | Impact location + audio onset timing | Foot placement + floor-sound timing | Discrete contacts have separable spatial and temporal fidelity | Multiple feet and intentional syncopation complicate matching | Foot-target deviation and soft onset alignment | Explore; define choreographic ground truth |
+| Robot grasp evaluation | K-0004 | evaluation | Spatial impact + temporal onset | Contact pose + timing + force | A realism aggregate can hide contact failure | Sustained multi-contact and force add a third dimension | Pose error, timing error, force envelope, task success | Candidate; extend beyond two metrics |
+| Plosive lip-sync evaluation | K-0004 | evaluation | Audio onset ↔ acceleration peak | Phoneme event ↔ lip-closure event | Sparse acoustic events align with visible contacts | Coarticulation makes acceptable timing context-dependent | Closure completeness and phoneme-conditioned timing | Explore with speech-perception thresholds |
+| Conducting animation | K-0004 | evaluation | Audio events ↔ motion events | Beat/downbeat ↔ baton extrema | Temporal correspondence is meaningful | There is usually no fixed spatial contact target | Beat alignment plus trajectory-style score | Keep K-0004; reject K-0001 mapping |
+
+## Portfolio notes
+
+- The matrix deliberately crosses applications with mechanisms, inverse uses, data strategies, and metrics.
+- Candidate names that sound familiar may already exist in their target literature. Novelty is not assumed.
+- The racket concept is developed only to demonstrate record depth; selection does not imply it is the most commercially valuable idea.

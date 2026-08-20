@@ -1,0 +1,57 @@
+name: Seed question
+description: Start a bounded inquiry from one question and one or more sources.
+title: "[Seed]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A strong seed states the decision it should enable. Source-backed claims and cross-domain hypotheses will be kept separate.
+  - type: textarea
+    id: question
+    attributes:
+      label: Exact question
+      description: Write one question that can anchor the inquiry.
+      placeholder: What reusable mechanisms can we transfer from ...?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source artifacts
+      description: Add canonical links, citations, and any known evidence locations.
+      placeholder: |
+        - URL or citation
+        - Relevant section, figure, page, or timestamp
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Desired output or decision
+      description: What should a useful answer enable someone to decide or do?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and boundaries
+      description: Name included idea types, excluded domains, constraints, and affected users.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence standard
+      options:
+        - Exploratory — hypotheses are useful if clearly labeled
+        - Decision support — important claims need primary sources
+        - High stakes — specialist review and stronger validation required
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Success condition
+      description: How will we know the inquiry produced a useful result?
+    validations:
+      required: true
